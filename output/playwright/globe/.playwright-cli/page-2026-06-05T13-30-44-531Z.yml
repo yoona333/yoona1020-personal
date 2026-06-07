@@ -1,0 +1,362 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Yoona AI × Web3 Builder" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - img [ref=e6]
+        - generic [ref=e9]:
+          - generic [ref=e10]: Yoona
+          - generic [ref=e11]: AI × Web3 Builder
+      - generic [ref=e12]:
+        - button "切换日夜间模式" [ref=e13]:
+          - img [ref=e14]
+        - button "打开导航" [ref=e17]:
+          - img [ref=e18]
+  - main [ref=e19]:
+    - generic [ref=e20]:
+      - generic [ref=e22]:
+        - generic [ref=e23]:
+          - paragraph [ref=e24]:
+            - img [ref=e25]
+            - text: AI × Web3 Builder
+          - heading "Yoona，做 Web3 定制化开发的 AI × Web3 女生" [level=1] [ref=e28]
+          - paragraph [ref=e29]: 我写智能合约，也做区块链前端。现在正在把 AI 工具、智能体和自动化开发流程融入 Web3 项目开发、学习记录和真实交付里。
+          - paragraph [ref=e30]: 我不是一开始就知道自己要做什么，但我一直在把眼前的项目做好。
+          - generic [ref=e31]:
+            - link "预约合作咨询" [ref=e32] [cursor=pointer]:
+              - /url: /contact
+              - img [ref=e33]
+              - text: 预约合作咨询
+            - link "查看我的项目" [ref=e35] [cursor=pointer]:
+              - /url: /projects
+              - img [ref=e36]
+              - text: 查看我的项目
+        - generic "Web3 project network globe" [ref=e39]:
+          - generic: Web3 nodes · AI workflows · Project delivery
+          - generic:
+            - generic:
+              - generic: Yoona · Jiangxi
+            - generic:
+              - generic: ZAMA FHE
+            - generic:
+              - generic: EIP-7702
+            - generic:
+              - generic: Chainlink VRF
+      - generic [ref=e41]:
+        - generic [ref=e42]:
+          - paragraph [ref=e43]: 6+
+          - paragraph [ref=e44]: 首批项目方向
+        - generic [ref=e45]:
+          - paragraph [ref=e46]: "2022"
+          - paragraph [ref=e47]: 开始区块链学习
+        - generic [ref=e48]:
+          - paragraph [ref=e49]: AI × Web3
+          - paragraph [ref=e50]: 长期方向
+        - generic [ref=e51]:
+          - paragraph [ref=e52]: 中英双语
+          - paragraph [ref=e53]: 未来内容结构
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - paragraph [ref=e56]: Capabilities
+          - heading "我希望别人快速记住：一个真实做项目的 Web3 技术女生" [level=2] [ref=e57]
+          - paragraph [ref=e58]: 不是只写技术名词，而是把每个项目解决的问题、我负责的部分、以及它能服务什么业务讲清楚。
+        - generic [ref=e59]:
+          - article [ref=e60]:
+            - img [ref=e61]
+            - heading "智能合约" [level=3] [ref=e65]
+            - paragraph [ref=e66]: NFT、拍卖、VRF 随机数、EIP-7702 代付、Uniswap、FHE 盲拍等项目实践。
+          - article [ref=e67]:
+            - img [ref=e68]
+            - heading "区块链前端" [level=3] [ref=e72]
+            - paragraph [ref=e73]: 用 Next.js、React、TypeScript、Wagmi、Ethers / Viem 把链上能力做成可操作界面。
+          - article [ref=e74]:
+            - img [ref=e75]
+            - heading "AI × Web3" [level=3] [ref=e78]
+            - paragraph [ref=e79]: 把 AI 工具、智能体、自动化流程放进学习、开发、文档和真实交付。
+      - generic [ref=e81]:
+        - generic [ref=e82]:
+          - generic [ref=e83]:
+            - paragraph [ref=e84]: Featured Projects
+            - heading "精选项目先看这里" [level=2] [ref=e85]
+            - paragraph [ref=e86]: 首批项目会优先展示隐私计算、账户抽象、链上随机数和 DEX 实践。真实截图和链接补齐后可以直接上线。
+          - link "全部项目" [ref=e87] [cursor=pointer]:
+            - /url: /projects
+            - img [ref=e88]
+            - text: 全部项目
+        - generic [ref=e92]:
+          - article [ref=e93]:
+            - generic [ref=e94]:
+              - generic [ref=e95]:
+                - generic [ref=e96]: Asset slot
+                - img [ref=e97]
+              - generic [ref=e101]:
+                - paragraph [ref=e102]: ZAMA FHE 盲拍系统
+                - paragraph [ref=e103]: 需要补充系统截图、演示视频和仓库链接。
+            - generic [ref=e104]:
+              - generic [ref=e105]:
+                - generic [ref=e106]: 精选项目第一位
+                - generic [ref=e107]: 隐私拍卖 / FHE / DApp
+              - heading "ZAMA FHE 盲拍系统" [level=3] [ref=e108]
+              - paragraph [ref=e109]: 一个基于 ZAMA FHEVM 的隐私盲拍系统，用加密数据保护用户出价过程，只在必要阶段公开结果。
+              - generic [ref=e110]:
+                - generic [ref=e111]: Solidity
+                - generic [ref=e112]: ZAMA FHEVM
+                - generic [ref=e113]: ERC7984
+                - generic [ref=e114]: Next.js
+                - generic [ref=e115]: TypeScript
+              - list [ref=e116]:
+                - listitem [ref=e117]:
+                  - generic [ref=e119]: 隐私出价
+                - listitem [ref=e120]:
+                  - generic [ref=e122]: 加密金额
+                - listitem [ref=e123]:
+                  - generic [ref=e125]: 盲拍流程
+                - listitem [ref=e126]:
+                  - generic [ref=e128]: 前沿 Web3 隐私计算探索
+              - generic [ref=e129]:
+                - generic [ref=e130]: Demo / GitHub / Blog 链接待补充
+                - link "查看项目页" [ref=e131] [cursor=pointer]:
+                  - /url: /projects
+                  - img [ref=e132]
+                  - text: 查看项目页
+          - article [ref=e136]:
+            - generic [ref=e137]:
+              - generic [ref=e138]:
+                - generic [ref=e139]: Asset slot
+                - img [ref=e140]
+              - generic [ref=e144]:
+                - paragraph [ref=e145]: EIP-7702 批量代付
+                - paragraph [ref=e146]: 需要补充流程图、测试网记录、代码仓库和博客链接。
+            - generic [ref=e147]:
+              - generic [ref=e148]:
+                - generic [ref=e149]: 首页精选
+                - generic [ref=e150]: 账户抽象 / Gas 代付 / Web3 基础设施
+              - heading "EIP-7702 批量代付" [level=3] [ref=e151]
+              - paragraph [ref=e152]: 一个基于 EIP-7702 的批量代付实践，用来探索用户无 Gas 时如何通过 Sponsor 完成链上操作。
+              - generic [ref=e153]:
+                - generic [ref=e154]: Solidity
+                - generic [ref=e155]: EIP-7702
+                - generic [ref=e156]: Hardhat
+                - generic [ref=e157]: Ethers
+                - generic [ref=e158]: Node.js
+              - list [ref=e159]:
+                - listitem [ref=e160]:
+                  - generic [ref=e162]: Gas Sponsor
+                - listitem [ref=e163]:
+                  - generic [ref=e165]: 批量授权
+                - listitem [ref=e166]:
+                  - generic [ref=e168]: 脚本自动化
+                - listitem [ref=e169]:
+                  - generic [ref=e171]: 用户体验基础设施
+              - generic [ref=e172]:
+                - generic [ref=e173]: Demo / GitHub / Blog 链接待补充
+                - link "查看项目页" [ref=e174] [cursor=pointer]:
+                  - /url: /projects
+                  - img [ref=e175]
+                  - text: 查看项目页
+          - article [ref=e179]:
+            - generic [ref=e180]:
+              - generic [ref=e181]:
+                - generic [ref=e182]: Asset slot
+                - img [ref=e183]
+              - generic [ref=e187]:
+                - paragraph [ref=e188]: Chainlink VRF 2.5 获取真实随机数
+                - paragraph [ref=e189]: 需要补充请求记录、合约截图和技术文章链接。
+            - generic [ref=e190]:
+              - generic [ref=e191]:
+                - generic [ref=e192]: 项目页与博客重点
+                - generic [ref=e193]: 链上随机数 / 链上游戏 / NFT 抽奖
+              - heading "Chainlink VRF 2.5 获取真实随机数" [level=3] [ref=e194]
+              - paragraph [ref=e195]: 一个使用 Chainlink VRF 2.5 获取链上真实随机数的实践，适用于抽奖、盲盒、链游和 NFT 随机奖励场景。
+              - generic [ref=e196]:
+                - generic [ref=e197]: Solidity
+                - generic [ref=e198]: Chainlink VRF 2.5
+                - generic [ref=e199]: Hardhat
+                - generic [ref=e200]: OpenZeppelin
+              - list [ref=e201]:
+                - listitem [ref=e202]:
+                  - generic [ref=e204]: 真实随机数
+                - listitem [ref=e205]:
+                  - generic [ref=e207]: 订阅流程
+                - listitem [ref=e208]:
+                  - generic [ref=e210]: 回调处理
+                - listitem [ref=e211]:
+                  - generic [ref=e213]: 抽奖/NFT 场景
+              - generic [ref=e214]:
+                - generic [ref=e215]: Demo / GitHub / Blog 链接待补充
+                - link "查看项目页" [ref=e216] [cursor=pointer]:
+                  - /url: /projects
+                  - img [ref=e217]
+                  - text: 查看项目页
+      - generic [ref=e221]:
+        - generic [ref=e222]:
+          - paragraph [ref=e223]: Story
+          - heading "从不确定，到慢慢把方向做出来" [level=2] [ref=e224]
+          - paragraph [ref=e225]: 成长故事是这个网站的重要叙事线。它要让招聘方、项目方和学生都能看到：我的能力不是包装出来的，是一点点做出来的。
+        - generic [ref=e226]:
+          - article [ref=e227]:
+            - paragraph [ref=e228]: "2022"
+            - heading "进入区块链技术专业" [level=3] [ref=e229]
+            - paragraph [ref=e230]: 来到江西软件职业技术大学，一开始并不确定专业会带我去哪，但选择先把眼前的课程和班级工作做好。
+          - article [ref=e231]:
+            - paragraph [ref=e232]: 大一
+            - heading "班长与心理委员" [level=3] [ref=e233]
+            - paragraph [ref=e234]: 处理通知、统计、沟通和协调。事情不大，却让我更早理解责任感、执行力和稳定交付。
+          - article [ref=e235]:
+            - paragraph [ref=e236]: 大学期间
+            - heading "专业学习与证书积累" [level=3] [ref=e237]
+            - paragraph [ref=e238]: 获得奖学金、三好学生、优秀共青团干部、软件设计师、计算机二级、英语四级、英语六级、1+X 智能合约开发证书等。
+          - article [ref=e239]:
+            - paragraph [ref=e240]: 大二暑假
+            - heading "进入企业实习" [level=3] [ref=e241]
+            - paragraph [ref=e242]: 接触真实开发任务，做过 Node.js、文件处理插件、DOCX 转 PDF 等工作，意识到技术要能解决真实问题。
+      - generic [ref=e244]:
+        - generic [ref=e245]:
+          - paragraph [ref=e246]: Services
+          - heading "可以合作的方向" [level=2] [ref=e247]
+          - paragraph [ref=e248]: 服务入口不会写得像机构官网。它更像一个清楚的合作菜单：我能做什么、适合什么场景、你可以先找我聊什么。
+        - generic [ref=e249]:
+          - article [ref=e250]:
+            - heading "Web3 DApp 定制开发" [level=3] [ref=e251]
+            - paragraph [ref=e252]: 把合约能力做成用户能真实操作的前端页面，适合项目原型、Demo、课程作品和小型业务验证。
+            - generic [ref=e253]:
+              - generic [ref=e254]: 钱包连接
+              - generic [ref=e255]: 合约读写
+              - generic [ref=e256]: 交易状态
+              - generic [ref=e257]: 测试网部署
+          - article [ref=e258]:
+            - heading "智能合约开发与调试" [level=3] [ref=e259]
+            - paragraph [ref=e260]: 围绕 NFT、拍卖、抽奖、代付、DEX 等场景设计合约逻辑，并配合测试和部署脚本。
+            - generic [ref=e261]:
+              - generic [ref=e262]: Solidity
+              - generic [ref=e263]: Hardhat
+              - generic [ref=e264]: OpenZeppelin
+              - generic [ref=e265]: 部署脚本
+          - article [ref=e266]:
+            - heading "区块链前端开发" [level=3] [ref=e267]
+            - paragraph [ref=e268]: 使用 Next.js、React、TypeScript、Wagmi、Ethers / Viem，把链上流程做成清晰可用的界面。
+            - generic [ref=e269]:
+              - generic [ref=e270]: Next.js
+              - generic [ref=e271]: TypeScript
+              - generic [ref=e272]: Wagmi
+              - generic [ref=e273]: Ethers / Viem
+          - article [ref=e274]:
+            - heading "AI × Web3 项目原型" [level=3] [ref=e275]
+            - paragraph [ref=e276]: 探索 AI Agent、自动化工作流、链上工具调用和 Web3 产品 Demo 的早期设计与实现。
+            - generic [ref=e277]:
+              - generic [ref=e278]: AI Agent
+              - generic [ref=e279]: Tool Use
+              - generic [ref=e280]: Workflow
+              - generic [ref=e281]: Demo 设计
+          - article [ref=e282]:
+            - heading "技术文章 / 项目文档" [level=3] [ref=e283]
+            - paragraph [ref=e284]: 把复杂的技术流程整理成文章、README、演示脚本和学习笔记，让项目更容易被理解。
+            - generic [ref=e285]:
+              - generic [ref=e286]: 项目复盘
+              - generic [ref=e287]: README
+              - generic [ref=e288]: 技术博客
+              - generic [ref=e289]: 口播脚本
+          - article [ref=e290]:
+            - heading "学习陪跑 / 社群咨询" [level=3] [ref=e291]
+            - paragraph [ref=e292]: 面向想入门 Web3 或 AI 的学生，提供更真实、更贴近普通学习者的路线和项目拆解。
+            - generic [ref=e293]:
+              - generic [ref=e294]: Web3 入门
+              - generic [ref=e295]: AI 工具
+              - generic [ref=e296]: 项目拆解
+              - generic [ref=e297]: 学习社群
+      - generic [ref=e298]:
+        - generic [ref=e299]:
+          - generic [ref=e300]:
+            - paragraph [ref=e301]: Blog
+            - heading "把复杂技术写成真实的人可以读懂的内容" [level=2] [ref=e302]
+            - paragraph [ref=e303]: 博客第一版先按栏目搭好，后面可以逐步把项目复盘、学习笔记、口播稿和教程沉淀进来。
+          - link "阅读技术博客" [ref=e304] [cursor=pointer]:
+            - /url: /blog
+            - img [ref=e305]
+            - text: 阅读技术博客
+        - generic [ref=e307]:
+          - article [ref=e308]:
+            - heading "Web3 项目复盘" [level=3] [ref=e309]
+            - paragraph [ref=e310]: 记录项目从需求、合约、前端到部署的完整过程。
+          - article [ref=e311]:
+            - heading "智能合约学习" [level=3] [ref=e312]
+            - paragraph [ref=e313]: 拆解 Solidity、测试、部署和常见业务合约。
+          - article [ref=e314]:
+            - heading "AI × Web3 观察" [level=3] [ref=e315]
+            - paragraph [ref=e316]: 记录 AI Agent、链上自动化和 Web3 产品 Demo 的学习。
+          - article [ref=e317]:
+            - heading "AI 工具使用" [level=3] [ref=e318]
+            - paragraph [ref=e319]: 把 AI 工具放进真实学习、写作和开发流程里。
+      - generic [ref=e321]:
+        - generic [ref=e322]:
+          - paragraph [ref=e323]: Work / Community
+          - heading "想做 Web3 小项目，或想从零学 AI × Web3，可以先从一次聊天开始。" [level=2] [ref=e324]
+          - paragraph [ref=e325]: 项目方可以带着需求来，学生可以带着困惑来。这个网站会持续记录我真实做过的项目，也会慢慢成为学习社群和合作咨询的入口。
+        - generic [ref=e326]:
+          - link "预约合作咨询" [ref=e327] [cursor=pointer]:
+            - /url: /contact
+            - img [ref=e328]
+            - text: 预约合作咨询
+          - link "加入学习社群" [ref=e330] [cursor=pointer]:
+            - /url: /contact
+            - img [ref=e331]
+            - text: 加入学习社群
+          - link "联系方式" [ref=e336] [cursor=pointer]:
+            - /url: /contact
+            - img [ref=e337]
+            - text: 联系方式
+  - contentinfo [ref=e339]:
+    - generic [ref=e340]:
+      - generic [ref=e341]:
+        - generic [ref=e342]:
+          - img [ref=e344]
+          - generic [ref=e347]:
+            - paragraph [ref=e348]: Yoona · 张欢
+            - paragraph [ref=e349]: 做 Web3 定制化开发的 AI × Web3 女生
+        - paragraph [ref=e350]: 这里不是一个包装出来的作品集，而是我真实做过、学过、踩过坑的记录。
+      - generic [ref=e351]:
+        - paragraph [ref=e352]: 栏目
+        - generic [ref=e353]:
+          - link "首页" [ref=e354] [cursor=pointer]:
+            - /url: /
+          - link "关于" [ref=e355] [cursor=pointer]:
+            - /url: /about
+          - link "项目" [ref=e356] [cursor=pointer]:
+            - /url: /projects
+          - link "博客" [ref=e357] [cursor=pointer]:
+            - /url: /blog
+          - link "服务" [ref=e358] [cursor=pointer]:
+            - /url: /services
+          - link "联系" [ref=e359] [cursor=pointer]:
+            - /url: /contact
+      - generic [ref=e360]:
+        - paragraph [ref=e361]: 公开平台
+        - generic [ref=e362]:
+          - link "GitHub yoona333" [ref=e363] [cursor=pointer]:
+            - /url: https://github.com/yoona333
+            - generic [ref=e364]:
+              - img [ref=e365]
+              - generic [ref=e369]: GitHub
+            - generic [ref=e370]: yoona333
+          - link "CSDN yoona333" [ref=e371] [cursor=pointer]:
+            - /url: https://blog.csdn.net/yoona333
+            - generic [ref=e372]:
+              - img [ref=e373]
+              - generic [ref=e377]: CSDN
+            - generic [ref=e378]: yoona333
+          - link "Twitter / X zhovyx" [ref=e379] [cursor=pointer]:
+            - /url: https://x.com/zhovyx
+            - generic [ref=e380]:
+              - img [ref=e381]
+              - generic [ref=e385]: Twitter / X
+            - generic [ref=e386]: zhovyx
+          - link "Telegram yoona1020" [ref=e387] [cursor=pointer]:
+            - /url: https://t.me/yoona1020
+            - generic [ref=e388]:
+              - img [ref=e389]
+              - generic [ref=e392]: Telegram
+            - generic [ref=e393]: yoona1020
+    - generic [ref=e394]: © 2026 Yoona. Built for AI × Web3 stories, projects, and real delivery.
+  - button "Open Next.js Dev Tools" [ref=e400] [cursor=pointer]:
+    - img [ref=e401]
+  - alert [ref=e404]
